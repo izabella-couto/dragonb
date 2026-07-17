@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DragonB</title>
+    <link rel="stylesheet" href="estilo.css" />
+
+    <link rel="icon" type="image/jpg" href="logotipo.jpg" />
+
+    <link rel="apple-touch-icon" href="logotipo.jpg" />
+
+    <!-- ==========================================
+       THUMBNAIL / PREVIEW (Protocolo Open Graph)
+       ========================================== -->
+    <!-- Título e descrição que aparecem na prévia -->
+    <meta property="og:title" content="DragonB" />
+    <meta property="og:description" content="Esportes" />
+
+    <meta property="og:image" content="./logotipo.jpg" />
+    <meta property="og:image:type" content="image/jpg" />
+  </head>
+  <body>
+    <header class="sport-header">
+      <div class="header-inner">
+        <a class="logo" href="#">
+          <div class="logo-icon">
+            <i
+              class="ti ti-trophy"
+              style="color: #fff; font-size: 16px"
+              aria-hidden="true"
+            ></i>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">DRAGONB</span>
+            <span class="logo-tagline">Esportes</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegação principal">
+          <a class="nav-link active" href="./index.html">Início</a>
+          <a class="nav-link" href="./postagens.html">Postagens</a>
+          <a class="nav-link" href="./sobre-nos.html">Sobre nós</a>
+        </nav>
+      </div>
+    </header>
+
+    <canvas id="c"></canvas>
+    <div id="ui">
+      <div id="title">DragonB</div>
+      <div id="subtitle">
+        Pedro da RV &nbsp;·&nbsp; Kauã da 211 &nbsp;·&nbsp; Asafe
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
